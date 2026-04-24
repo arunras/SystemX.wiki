@@ -51,8 +51,8 @@ The **load balancer** is the first point of contact inside a data center after t
 * **Scalability:** You can add servers to increase capacity seamlessly. Load balancers make upscaling or downscaling transparent to end users.
 * **Performance:** Load balancers can forward requests to servers with the lowest load, improving response times and resource utilization.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/ee0a8aa4-7cb5-42b6-8ba7-d3f03d22d34e" />
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/479d08c1-fd44-404a-88fd-0fab4e9b9dd4" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/ee0a8aa4-7cb5-42b6-8ba7-d3f03d22d34e" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/479d08c1-fd44-404a-88fd-0fab4e9b9dd4" />
 
 Load Balancers ensure reliability by continuously monitoring server health and directing traffic only to servers that can respond efficiently.
 
