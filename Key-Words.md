@@ -1,0 +1,2 @@
+* **Orchestrator:** is an automated system that coordinates, manages, and executes complex workflows involving multiple individual tasks.
+* **Automation:** refers to making a single task run on its own (like a script backing up a database).
