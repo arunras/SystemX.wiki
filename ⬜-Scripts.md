@@ -1,0 +1,1 @@
+* While `WebSockets` provide excellent real-time capabilities, they introduce persistent connection overhead and architectural complexity.
