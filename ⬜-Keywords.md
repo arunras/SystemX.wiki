@@ -3,3 +3,5 @@
 * Architectural Complexity
 * Resource Consumption
 * Update Latency
+* Real-time
+* Complexity
