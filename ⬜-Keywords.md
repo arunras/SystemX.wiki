@@ -1,5 +1,9 @@
-* High-Throughput
+# Non-Functional
+* Durability
 * Low-Latency
+* High-Throughput
+
+# Core
 * Architectural Complexity
 * Resource Consumption
 * Update Latency
