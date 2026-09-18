@@ -1,3 +1,14 @@
+# Hardware
+- CPU Stavation
+- Memory (RAM) Exhaustion
+- Network Bandwidth Chokpoint
+- Disk I/O bottlenecks
+
+# Principles
+* Persistent Connection: For low latency.
+* Pub/Sub: For scaling across servers.
+* State Management: For reliability.
+
 # Non-Functional
 * Durability
 * Low-Latency
