@@ -1,5 +1,18 @@
+# Database
+- Contention
+- Ingestion
+- Read-Heavy (Fan-Out on Read)
+- Write-Heavy (Fan-Out on Write)
+
+# RealTime Update Pattern
+- Persistent Connection Management
+- Low-latency message routing
+- Message ordering
+- Routing Messages
+- Time-Sortable ID Generation (Snowflake IDs)
+
 # Hardware
-- CPU Stavation
+- CPU Starvation
 - Memory (RAM) Exhaustion
 - Network Bandwidth Chokpoint
 - Disk I/O bottlenecks
@@ -22,14 +35,21 @@
 * Complexity
 
 # Redis
-* Redis Steams
-* The Microsecond In-Memory Engine
-* Consumer Group > Worker 1, 2, 3,...
-* Performance
+- Redis Steams
+- Channel
+- The Microsecond In-Memory Engine
+- Consumer Group > Worker 1, 2, 3,...
+- Performance
+- Distributed Hash Table
+- Global Lookup Table Mapping
+- Redis Clusters
+- Sessions Cluster
+- Sub-millisecond
 
 # Kafka
 * Retention Policies
 * High Throughput
+- Fault-Tolerant
 * Append-Only
 * Durability
 * In-Sync-Replica (ISR)
