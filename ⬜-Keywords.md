@@ -1,3 +1,7 @@
+# Scaling
+- Read Replicas (Read-Heavy Scaling)
+- Sharding (Write & Storage Scaling)
+
 # Database
 - Contention
 - Ingestion
@@ -10,6 +14,9 @@
 - Message ordering
 - Routing Messages
 - Time-Sortable ID Generation (Snowflake IDs)
+- Concurrent
+- Operational Transformation (OT)
+- Conflict-free Replicated Data Types (CRDTs)
 
 # Hardware
 - CPU Starvation
@@ -23,9 +30,13 @@
 * State Management: For reliability.
 
 # Non-Functional
-* Durability
-* Low-Latency
-* High-Throughput
+- Availability
+- Consistency
+- Scalability
+- Latency
+- Durability
+- High-Throughput
+- Constraints
 
 # Core
 * Architectural Complexity
