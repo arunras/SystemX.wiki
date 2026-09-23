@@ -7,6 +7,7 @@
 - Ingestion
 - Read-Heavy (Fan-Out on Read)
 - Write-Heavy (Fan-Out on Write)
+- Consistent Hashing
 
 # RealTime Update Pattern
 - Persistent Connection Management
