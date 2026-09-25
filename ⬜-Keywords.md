@@ -1,15 +1,16 @@
 # Stateful vs Stateless Server
-* **Stateful**
+* **Stateful:**
   - ✅ Ultra Low Latency
   - ✅ Deterministic Execution
   - ✅ Race Condition Prevention
   - ❌ Complex Routing (Sticky Connections)
   - ❌ Intricate Fault Tolerance
-* **Stateless**
+* **Stateless:**
   - ✅ Elastic Scaling
   - ✅ Resilient Failover
   - ❌ Read-Modify-Write
   - ❌ Distributed Race Conditions
+* **Hybrid Model:** Use both for different functionalities
 
 # Scaling
 - Read Replicas (Read-Heavy Scaling)
