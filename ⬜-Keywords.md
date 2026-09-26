@@ -76,6 +76,8 @@
 - Durability
 - High-Throughput
 - Constraints
+- Consistency-Over-Availability
+- Availability-Over-Consistency
 
 # Core
 * Architectural Complexity
