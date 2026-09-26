@@ -1,3 +1,6 @@
+# Principles
+- Separation of Concerns
+
 # Redis
 - Redis Steams
 - Channel
