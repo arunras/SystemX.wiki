@@ -1,3 +1,27 @@
+# Redis
+- Redis Steams
+- Channel
+- The Microsecond In-Memory Engine
+- Consumer Group > Worker 1, 2, 3,...
+- Performance
+- Distributed Hash Table
+- Global Lookup Table Mapping
+- Redis Clusters
+- Sessions Cluster
+- Sub-millisecond
+- Redis RDB (Redis Database Snapshot)
+- AOF (Append-Only File Log)
+- Point-in-time snapshot
+- Command-Logging
+- Extremely Fast
+
+
+# Algorithms
+- Nearest-Neighbor Strategy
+- Read-Only Inspection Strategy
+- Split-Brain
+- Stop-The-World
+
 # Stateful vs Stateless Server
 * **Stateful:**
   - ✅ Ultra Low Latency
@@ -59,18 +83,6 @@
 * Update Latency
 * Real-time
 * Complexity
-
-# Redis
-- Redis Steams
-- Channel
-- The Microsecond In-Memory Engine
-- Consumer Group > Worker 1, 2, 3,...
-- Performance
-- Distributed Hash Table
-- Global Lookup Table Mapping
-- Redis Clusters
-- Sessions Cluster
-- Sub-millisecond
 
 # Kafka
 * Retention Policies
