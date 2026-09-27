@@ -1,3 +1,9 @@
+# DeCouple
+- Redis Pub/Sub
+- Redis Steams
+- Kafka
+- Queue
+
 # Network
 - Network Latency
 - End-To-End (e2e) Request Latency
