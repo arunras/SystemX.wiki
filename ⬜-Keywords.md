@@ -1,7 +1,14 @@
+# Network
+- Network Latency
+- End-To-End (e2e) Request Latency
+- Request Queuing Time
+- Request Per Second (RPS)
+
 # Principles
 - Separation of Concerns
 
 # Redis
+- Key-Value (KV) cache
 - Redis Steams
 - Channel
 - The Microsecond In-Memory Engine
