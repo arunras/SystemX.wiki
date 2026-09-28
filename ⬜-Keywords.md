@@ -1,8 +1,20 @@
-# DeCouple
-- Redis Pub/Sub
-- Redis Steams
-- Kafka
-- Queue
+# Messaging Patterns (DeCouple)
+* Redis
+  - Redis Pub/Sub
+    - Push-Based
+    - Fire-and-forget
+    - Broadcast
+    - Channel
+  - Redis Streams
+    - Pull-Based
+    - Durable
+    - Append-Only Log
+* Kafka
+  - Pull-Based
+  - Disk-first commit log
+  - Sequential I/)
+  - Immutable
+* Queue
 
 # Network
 - Network Latency
