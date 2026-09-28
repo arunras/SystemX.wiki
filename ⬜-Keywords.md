@@ -1,3 +1,5 @@
+# Inquisitive
+
 # Messaging Patterns (DeCouple)
 * Redis
   - Redis Pub/Sub
