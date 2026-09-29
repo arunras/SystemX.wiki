@@ -1,4 +1,6 @@
-# Inquisitive
+# LLM
+- Inquisitive
+- Token Context Window
 
 # Messaging Patterns (DeCouple)
 * Redis
