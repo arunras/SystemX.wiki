@@ -1,6 +1,15 @@
+# Long Running Task Pattern
+- Resource Starvation 
+- Thread Exhaustion 
+
+# System
+- Resource Management
+- Client Communication
+
 # LLM
 - Inquisitive
 - Token Context Window
+- Prompt Context Window
 
 # Messaging Patterns (DeCouple)
 * Redis
