@@ -1,3 +1,9 @@
+# Zookeeper
+* ZNode Types:
+  - Persistent
+  - Ephemeral
+  - Sequential 
+
 # Long Running Task Pattern
 - Resource Starvation 
 - Thread Exhaustion 
