@@ -9,3 +9,9 @@
   - **Strong Consistency for Writes (Bids):**  Bids must process sequentially to guarantee that no two users win with the same price, and out-of-order bids are rejected.
   - **Low Latency Real-Time Updates:** Price updates must push to active viewers instantly to drive engagement.
   - **Scale Assumption:** Design to support **10M+ concurrent auctions** with massive sudden surges as auctions near there end times.
+
+# 2. Entities
+
+# 3. APIs
+
+# 4. Design Deep Dive
