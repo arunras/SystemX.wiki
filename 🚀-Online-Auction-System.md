@@ -23,17 +23,7 @@ A relational database (like PostgreSQL) is ideal for standard metadata to ensure
 * `POST /auctions/{auctions_id}/bids` -> Submits a new bid attempt.
 
 # 4. Design
-```
-[Client] ---> [API Gateway] ---> [Auction Service] ---> [PostgreSQL (Metadata)]
-
-    |                                 |
-    |                                 v
-    |--------> [Bid Service] ------> [Redis Cluster (Bid Processing / Lock)]
-
-    |                                 |
-    v                                 v
-[WebSocket Gateway] <------------ [Kafka / Pub-Sub]
-```
+<img width="3102" alt="auction" src="https://github.com/user-attachments/assets/6e4e37f6-eb3e-457f-b07b-c3679de56329" />
 
 * **Auction Service:** Manages static metadata, item creations, and historical lookups against the relational database.
 * **Bid Service:** A decoupled, ultra-lean service optimized purely for handling rapid incoming bid writes.
