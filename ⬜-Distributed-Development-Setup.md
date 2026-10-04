@@ -39,9 +39,23 @@ Distributed applications rely on running uniform components isolated across mult
 |ARM Virtualization|[UTM](https://mac.getutm.app/)|Running Linux/ARM distributions locally with near-native speed on Apple Silicons Macs|
 |Intel Virtualization|[VirtualBox](https://www.virtualbox.org/) or [VMware Fusion](https://www.vmware.com/products/desktop-hypervisor.html)|Running legacy x86 system VMs or multi-node Linux network architectures on Intel chips|
 
+* **Install Docker Desktop**  
+Docker is required to isolate and orchestrate your individual building blocks (like your load balancer and backend servers) inside lightweight containers.
+1. Download **Docker Desktop:**  
+```Bash
+brew install --cask docker
+```
+2. Launch **Docker** Application
+3. Accept the service agreement
+4. Wait a minute until the little icon in the top Mac menu bar turns solid green (indicating the Docker engine is running)
+5. Verify it in **Terminal:**
+```Bash
+docker compose version
+```
+
 # Code Editor & Remote Development Extensions
 Your IDE needs extensions capable of writing code one your local Mac while running it on a remote distributed node or inside a cluster.  
-* **IDE:** Download [Visual Studio Code](https://code.visualstudio.com/).
+* **IDE:** Download [Visual Studio Code](https://code.visualstudio.com/). `brew install --cask visual-studio-code`
 * **Essential Distributed Extensions:** 
   - **Remote - SSH:** Connects VS Code to any virtual machine or cloud node over SSH, letting you treat remote servers as your local workspace.
   - **Docker / Kubernetes:** Connects directly into local or remote clusters to manage contains logs and developments.
