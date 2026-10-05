@@ -9,6 +9,15 @@ docker compose -f docker/docker-compose.yml up -d
 docker compose -f docker/docker-compose.yml down
 ```
 
+✅ **Restart Subsystem**  
+```Bash
+# Pull down the broken UI container container instance
+docker compose -f docker/docker-compose.yml down kafka-ui
+
+# Restart the updated UI configuration in background mode
+docker compose -f docker/docker-compose.yml up -d kafka-ui
+```
+
 ## Spring-Boot
 * **Start App:**
 ```Bash
