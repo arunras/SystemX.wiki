@@ -9,6 +9,11 @@ docker compose -f docker/docker-compose.yml up -d
 docker compose -f docker/docker-compose.yml down
 ```
 
+* **Rebuild & Relaunch**  
+```Bash
+docker compose -f docker/docker-compose.yml up --build -d
+```
+
 ✅ **Restart Subsystem**  
 * **Kafka-UI**
 ```Bash
