@@ -1,3 +1,28 @@
+## Docker
+* **Start Up**
+```Bash
+docker compose -f docker/docker-compose.yml up -d
+```
+
+* **Shutdown**
+```Bash
+docker compose -f docker/docker-compose.yml down
+```
+
+## Spring-Boot
+* **Start App:**
+```Bash
+mvn clean spring-boot:run
+```
+
+## Clients
+* **Create User**
+```Bash
+curl -X POST http://localhost:8080/api/v1/users \
+     -H "Content-Type: application/json" \
+     -d '{"name": "System Architect", "email": "test@stream.io"}'
+```
+
 ## Peeking Inside The Distributed Containers
 To see system design in practice, inspect the containers to confirm data was routed correctly.
 
